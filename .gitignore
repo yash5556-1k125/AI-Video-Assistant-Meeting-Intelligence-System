@@ -1,0 +1,45 @@
+# Environment variables & secrets (CRITICAL)
+.env
+.env.local
+*.env
+
+# Media Downloads & Heavy Audio/Video Files
+downloads/
+*.wav
+*.mp3
+*.mp4
+*.mkv
+*.avi
+*.m4a
+
+# Python Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+
+# Python Cache & Bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Vector Database Collections
+vector_db/
+chroma.sqlite3
+
+# IDE & Editor Configs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Logs & Temporary Files
+*.log
+scratch/
+tmp/
+
+# Local archive of non-production & test files
+unnecessary/
