@@ -10,9 +10,8 @@
 [![ChromaDB](https://img.shields.io/badge/ChromaDB-Vector_Store-red.svg)](https://www.trychroma.com/)
 [![OpenAI Whisper](https://img.shields.io/badge/OpenAI-Whisper-black.svg?logo=openai&logoColor=white)](https://github.com/openai/whisper)
 [![Google Gemini](https://img.shields.io/badge/Google-Gemini-4285F4.svg?logo=google&logoColor=white)](https://ai.google.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-[Architecture](#-system-architecture) • [Features](#-key-features) • [Quickstart](#-quickstart--installation) • [Usage](#-usage) • [Tech Stack](#-technology-stack)
+[Overview](#-overview) • [Features](#-key-features) • [Architecture](#-system-architecture) • [Project Structure](#-project-structure) • [Tech Stack](#-technology-stack)
 
 </div>
 
@@ -103,61 +102,6 @@ AI VIDEO ASSISTANT/
 
 ---
 
-## 🚀 Quickstart & Installation
-
-### 1. Clone the Repository
-```bash
-git clone https://github.com/yash5556-1k125/AI-Video-Assistant-Meeting-Intelligence-System.git
-cd AI-Video-Assistant-Meeting-Intelligence-System
-```
-
-### 2. Create and Activate Virtual Environment
-```bash
-# Windows
-python -m venv .venv
-.venv\Scripts\activate
-
-# Linux / macOS
-python3 -m venv .venv
-source .venv/bin/activate
-```
-
-### 3. Install Dependencies
-```bash
-pip install -r requirements.txt
-```
-
-> **Note on FFmpeg:** FFmpeg is required for audio extraction. On Windows, install via `winget install Gyan.FFmpeg`. On macOS, use `brew install ffmpeg`. On Ubuntu/Debian, use `sudo apt install ffmpeg`.
-
-### 4. Configure Environment Variables
-Copy `.env.example` to `.env` and insert your API keys:
-```bash
-cp .env.example .env
-```
-Edit `.env`:
-```env
-GEMINI_API_KEY=your_gemini_api_key_here
-MISTRAL_API_KEY=your_mistral_api_key_here
-SARVAM_API_KEY=your_sarvam_api_key_here # Required for Hinglish speech
-```
-
----
-
-## 💻 Usage
-
-### Run the Interactive Streamlit Web UI
-```bash
-streamlit run app.py
-```
-Open **`http://localhost:8501`** in your browser to paste video links, upload recordings, view decisions, and chat with your meeting!
-
-### Run via Command-Line Interface (CLI)
-```bash
-python main.py
-```
-
----
-
 ## 🛠️ Technology Stack
 
 | Layer | Technologies | Role in System |
@@ -168,9 +112,3 @@ python main.py
 | **Reasoning LLMs** | `Google Gemini`, `Mistral AI` | High-recall fact extraction and Map-Reduce synthesis |
 | **Embeddings & Vector Store** | `all-MiniLM-L6-v2`, `ChromaDB` | 384-dimensional dense semantic vectors, sub-second cosine similarity search |
 | **UI & Visualization** | `Streamlit`, `ReportLab` | Reactive web interface and automatic on-the-fly PDF report generation |
-
----
-
-## 📝 License
-
-Distributed under the MIT License. See `LICENSE` for more information.
